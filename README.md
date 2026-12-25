@@ -75,6 +75,12 @@ Group your services into **profiles**, such as Personal and Work. Every profile 
 <summary><b>What's new in 1.6</b></summary>
 <br>
 
+**1.6.2**
+
+- Sessions and settings survive a missing or damaged settings file: the latest good backup is restored.
+- "Sign in with…" windows open as real windows, so the sign-in gets back to the app.
+- An app that could not load without a connection tries again on its own.
+
 **1.6.1**
 
 - Newer browser engine with the latest security fixes.
@@ -105,17 +111,17 @@ Open the [latest release](https://github.com/Amariless/Socialite/releases/latest
 
 | Your system | File to download | How to install |
 |:---|:---|:---|
-| **Windows 10 or 11** | `Socialite-Setup-1.6.1.exe` | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
-| **Ubuntu, Debian, Linux Mint** | `Socialite-1.6.1-linux-amd64.deb` | Double-click it, or run `sudo apt install ./Socialite-1.6.1-linux-amd64.deb` |
-| **Fedora, openSUSE** | `Socialite-1.6.1-linux-x86_64.rpm` | Double-click it, or run `sudo dnf install ./Socialite-1.6.1-linux-x86_64.rpm` (Fedora) or `sudo zypper install --allow-unsigned-rpm ./Socialite-1.6.1-linux-x86_64.rpm` (openSUSE) |
-| **Arch, Manjaro** | `Socialite-1.6.1-linux-x64.pacman` | `sudo pacman -U ./Socialite-1.6.1-linux-x64.pacman` |
-| **Any other Linux** | `Socialite-1.6.1-linux-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. Nothing to install. |
+| **Windows 10 or 11** | `Socialite-Setup-1.6.2.exe` | Run it. If SmartScreen appears, choose *More info*, then *Run anyway*. |
+| **Ubuntu, Debian, Linux Mint** | `Socialite-1.6.2-linux-amd64.deb` | Double-click it, or run `sudo apt install ./Socialite-1.6.2-linux-amd64.deb` |
+| **Fedora, openSUSE** | `Socialite-1.6.2-linux-x86_64.rpm` | Double-click it, or run `sudo dnf install ./Socialite-1.6.2-linux-x86_64.rpm` (Fedora) or `sudo zypper install --allow-unsigned-rpm ./Socialite-1.6.2-linux-x86_64.rpm` (openSUSE) |
+| **Arch, Manjaro** | `Socialite-1.6.2-linux-x64.pacman` | `sudo pacman -U ./Socialite-1.6.2-linux-x64.pacman` |
+| **Any other Linux** | `Socialite-1.6.2-linux-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. Nothing to install. |
 
 </div>
 
 `SHA256SUMS.txt` in the same release lets you check the files.
 
-**Tested on Linux:** version 1.6.1 was installed and opened on Ubuntu 22.04 and 24.04 and Debian 13 (`.deb`), and Fedora 44 and openSUSE Tumbleweed (`.rpm`). The AppImage was opened on Ubuntu 22.04, Debian 13, Fedora 44 and openSUSE Tumbleweed.
+**Tested on Linux:** version 1.6.2 was installed and opened on Ubuntu 22.04 and 24.04 and Debian 13 (`.deb`), and Fedora 44 and openSUSE Tumbleweed (`.rpm`). The AppImage was opened on Ubuntu 22.04, Debian 13, Fedora 44 and openSUSE Tumbleweed.
 
 **Updates:** Socialite checks for a new version shortly after it opens and every 6 hours, and offers to install it. Installed packages ask for your password. You can also update from *Settings → About*, or run `socialite --update` in a terminal on Linux.
 
