@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Amariless/Socialite/releases/latest"><img src="https://img.shields.io/github/v/release/Amariless/Socialite?label=version&color=6c5ce7" alt="Latest version"></a>
+  <a href="https://github.com/Amariless/Socialite/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/Socialite.json" alt="Installer downloads"></a>
   <img src="https://img.shields.io/badge/license-MIT-3d444d" alt="MIT license">
   <img src="https://img.shields.io/badge/platform-Windows_|_Linux-3d444d" alt="Windows and Linux">
 </p>
